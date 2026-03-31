@@ -28,3 +28,6 @@ The model was evaluated using:
 
 2. Run the project:
    python fraud_detection.py
+
+## Output Screenshot
+![Output](Screenshot.png)
